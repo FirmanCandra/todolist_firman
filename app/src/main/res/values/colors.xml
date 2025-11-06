@@ -1,0 +1,15 @@
+<resources>
+    <color name="colorPrimary">#2F6BFF</color>
+    <color name="colorPrimaryDark">#234FCC</color>
+    <color name="colorAccent">#00C2A8</color>
+
+    <color name="bgSurface">#FFFFFF</color>
+    <color name="textPrimary">#222222</color>
+    <color name="textSecondary">#777777</color>
+
+    <color name="cardBg">#F7F9FF</color>
+    <color name="chipLow">#E3F2FD</color>
+    <color name="chipMed">#FFF8E1</color>
+    <color name="chipHigh">#FFEBEE</color>
+    <color name="danger">#E53935</color>
+</resources>

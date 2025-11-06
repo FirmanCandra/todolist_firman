@@ -1,0 +1,66 @@
+<!-- res/values/strings.xml -->
+<resources>
+    <!-- App -->
+    <string name="app_name">TodoList Firman</string>
+
+    <!-- Main -->
+    <string name="hint_search">Cari</string>
+
+    <string name="status_all">Semua</string>
+    <string name="status_active">Aktif</string>
+    <string name="status_done">Selesai</string>
+
+    <string-array name="status_array">
+        <item>@string/status_all</item>
+        <item>@string/status_active</item>
+        <item>@string/status_done</item>
+    </string-array>
+
+    <!-- NILAI sort harus sama persis dengan yang dipakai di DAO/query -->
+    <string name="sort_deadline_asc">deadline_asc</string>
+    <string name="sort_deadline_desc">deadline_desc</string>
+    <string name="sort_created_asc">created_asc</string>
+    <string name="sort_created_desc">created_desc</string>
+
+    <string-array name="sort_array">
+        <item>@string/sort_deadline_asc</item>
+        <item>@string/sort_deadline_desc</item>
+        <item>@string/sort_created_asc</item>
+        <item>@string/sort_created_desc</item>
+    </string-array>
+
+    <!-- PRIORITAS untuk spinner di AddTaskActivity -->
+    <string name="priority_low">Rendah</string>
+    <string name="priority_medium">Sedang</string>
+    <string name="priority_high">Tinggi</string>
+
+    <string-array name="priority_array">
+        <item>@string/priority_low</item>
+        <item>@string/priority_medium</item>
+        <item>@string/priority_high</item>
+    </string-array>
+
+    <!-- Tombol dan teks UI -->
+    <string name="btn_add">Tambah</string>
+    <string name="btn_clear_done">Bersihkan Selesai</string>
+    <string name="btn_delete">HAPUS</string>
+    <string name="snack_deleted">Dihapus</string>
+    <string name="snack_undo">Urungkan</string>
+
+    <!-- Add/Edit titles (alias untuk kompatibilitas kode) -->
+    <string name="add_task">Tambah Tugas</string>
+    <string name="edit_task">Ubah Tugas</string>
+
+    <!-- Label di AddTaskActivity -->
+    <string name="label_title">Judul</string>
+    <string name="label_deadline">Tenggat</string>
+    <string name="label_priority">Prioritas</string>
+    <string name="title">Judul</string>
+    <string name="deadline">Tenggat</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+
+    <!-- Item row -->
+    <string name="meta_priority">Prioritas: %1$s</string>
+    <string name="meta_deadline"> • Tenggat: %1$s</string>
+</resources>
